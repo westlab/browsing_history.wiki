@@ -41,7 +41,7 @@ X-Data-Count: 2
    "created_at": "2014-09-10 13:49:24"
 },
 {
-   "id": 1,
+   "id": 2,
    "src_ip": "10.24.1.1",
    "dst_ip": "10.24.1.2",
    "title": "西研",
@@ -93,7 +93,7 @@ X-Data-Count: 2
    "created_at": "2014-09-10 13:49:24"
 },
 {
-   "id": 1,
+   "id": 2,
    "src_ip": "10.24.1.1",
    "dst_ip": "10.24.1.2",
    "title": "西研",
@@ -101,5 +101,33 @@ X-Data-Count: 2
    "browsing_time": 10,
    "created_at": "2014-09-10 13:49:24"
 }
+]
+```
+
+# GET /rankings
+
+頻出度でソートしたドメインを降順で返す。
+ドメインなので、すべてのURLをパースしなければならない。
+
+```
+GET /browsings/10.24.1.1
+
+```
+
+```
+HTTP/1.1 200 OK
+Content-Type: appication/json
+X-Data-Count: 2
+
+[
+{
+   "url": "http://google.com",
+   "count": 100
+},
+{
+   "url": "http://yahoo.com",
+   "count": 90
+}
+
 ]
 ```
