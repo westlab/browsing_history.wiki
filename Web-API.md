@@ -7,8 +7,20 @@
 
 
 # GET /browsings
+
+- データはcreate_atを降順で返す。
+- キーワードでdst_ip, src_ip, title, urlをOR検索し、ヒットしたものを返す。
+
+Queries
+
+| Field | Type | Default | Description
+| --- | --- | --- | ---
+| keyword | string |  | 検索キーワード
+| page | integer | 1 | ページ指定
+| limit | integer | 100 | 取得件数 (範囲1~100)
+
 ```
-GET /browsings
+GET /browsings?page=1&limit=100
 
 ```
 
@@ -39,3 +51,17 @@ X-Data-Count: 2
 ]
 ```
 
+# HEAD /browsings
+
+- GET /borwsingsのHTTP headerのみを返すもの
+
+```
+HEAD /browsings
+
+```
+
+```
+HTTP/1.1 200 OK
+Content-Type: appication/json
+X-Data-Count: 2
+```
