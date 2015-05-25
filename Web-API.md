@@ -104,13 +104,13 @@ X-Data-Count: 2
 ]
 ```
 
-# GET /rankings
+# GET /rankings/domain
 
 頻出度でソートしたドメインを降順で返す。
 ドメインなので、すべてのURLをパースしなければならない。
 
 ```
-GET /browsings/10.24.1.1
+GET /rankings/domain
 
 ```
 
@@ -130,4 +130,50 @@ X-Data-Count: 2
 }
 
 ]
+```
+
+
+# GET /rankings/src_ip
+
+web ページを見ている回数が多い順で返す。
+
+```
+GET /rankings/src_ip
+
+```
+
+```
+HTTP/1.1 200 OK
+Content-Type: appication/json
+X-Data-Count: 2
+
+[
+{
+   "name": "10.24.1.1",
+   "count": 100
+},
+{
+   "name": "10.24.1.2",
+   "count": 90
+}
+
+]
+```
+
+
+
+# GET /pofiles/:ip
+
+```
+/profiles/10.24.1.1
+```
+
+
+```
+{
+ "src_ip": "10.24.1.1",
+  "most_view":{ "url":"http://foo.bar",
+                "time": 1231234}
+  "number_of_view":123
+}
 ```
