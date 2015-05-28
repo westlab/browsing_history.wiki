@@ -2,8 +2,8 @@
 
 | field | type | null | unique | idx | description |
 | --- | --- | --- | --- | --- | --- |
-| word | string | false |  | | htmlからパースされたword |
-| count | integer | false |  | | 処理のされたhtmlの中のwordの出現回数 |
+| word | varchar(255) | false |  | | htmlからパースされたword |
+| count | int(11) | false |  | | 処理のされたhtmlの中のwordの出現回数 |
 | timestamp | datetime | false| | index_word_on_timestamp | 処理が終了した時間 |
 
 
