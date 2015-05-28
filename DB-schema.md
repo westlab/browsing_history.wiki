@@ -1,4 +1,4 @@
-wordcount
+# word
 
 | field | type | null | unique | idx | description |
 | --- | --- | --- | --- | --- | --- |
@@ -7,8 +7,8 @@ wordcount
 | timestamp | datetime | false| | | 処理が終了した時間 |
 
 
-negi_meta
-Store data like KVS
+# negi_meta
+Store meta data like KVS
 
 | field | type | null | unique | idx | description |
 | --- | --- | --- | --- | --- | --- |
