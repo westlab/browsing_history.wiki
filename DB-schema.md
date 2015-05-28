@@ -5,3 +5,13 @@ wordcount
 | word | string | false |  | | htmlからパースされたword |
 | count | integer | false |  | | 処理のされたhtmlの中のwordの出現回数 |
 | timestamp | datetime | false| | | 処理が終了した時間 |
+
+
+negi_meta
+Store data like KVS
+
+| field | type | null | unique | idx | description |
+| --- | --- | --- | --- | --- | --- |
+| name | string | false |  | |  name |
+| value | text | false |  | | value |
+
