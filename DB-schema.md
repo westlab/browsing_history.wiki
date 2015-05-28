@@ -12,6 +12,6 @@ Store data like KVS
 
 | field | type | null | unique | idx | description |
 | --- | --- | --- | --- | --- | --- |
-| name | string | false |  | |  name |
+| name | varchar(255) | false |  | |  name |
 | value | text | false |  | | value |
 
