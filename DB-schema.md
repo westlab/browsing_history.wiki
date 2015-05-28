@@ -12,6 +12,6 @@ Store meta data like KVS
 
 | field | type | null | unique | idx | description |
 | --- | --- | --- | --- | --- | --- |
-| name | varchar(255) | false |  | |  name |
+| name | varchar(255) | false | index_negi_meta_on_name | |  name |
 | value | text | false |  | | value |
 
