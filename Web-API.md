@@ -182,13 +182,122 @@ X-Data-Count: 2
 # GET /histograms/http
 
 ```
-/histograms/http
+HTTP/1.0 200 OK
+Content-Length: 837
+Content-Type: application/json
+Date: Wed, 03 Jun 2015 03:41:12 GMT
+Server: Werkzeug/0.10.4 Python/3.4.3
+X-Data-Count: 27
 
 [
-{ "time": "10:00", "count": 100},
-{ "time": "10:10", "count": 200},
-{ "time": "10:20", "count": 300}
+    {
+        "count": 0,
+        "time": "08:10"
+    },
+    {
+        "count": 0,
+        "time": "08:20"
+    },
+    {
+        "count": 0,
+        "time": "08:30"
+    },
+    {
+        "count": 0,
+        "time": "08:40"
+    },
+    {
+        "count": 0,
+        "time": "08:50"
+    },
+    {
+        "count": 0,
+        "time": "09:00"
+    },
+    {
+        "count": 0,
+        "time": "09:10"
+    },
+    {
+        "count": 0,
+        "time": "09:20"
+    },
+    {
+        "count": 0,
+        "time": "09:30"
+    },
+    {
+        "count": 0,
+        "time": "09:40"
+    },
+    {
+        "count": 0,
+        "time": "09:50"
+    },
+    {
+        "count": 0,
+        "time": "10:00"
+    },
+    {
+        "count": 0,
+        "time": "10:10"
+    },
+    {
+        "count": 0,
+        "time": "10:20"
+    },
+    {
+        "count": 0,
+        "time": "10:30"
+    },
+    {
+        "count": 0,
+        "time": "10:40"
+    },
+    {
+        "count": 0,
+        "time": "10:50"
+    },
+    {
+        "count": 0,
+        "time": "11:00"
+    },
+    {
+        "count": 0,
+        "time": "11:10"
+    },
+    {
+        "count": 0,
+        "time": "11:20"
+    },
+    {
+        "count": 0,
+        "time": "11:30"
+    },
+    {
+        "count": 0,
+        "time": "11:40"
+    },
+    {
+        "count": 0,
+        "time": "11:50"
+    },
+    {
+        "count": 0,
+        "time": "12:00"
+    },
+    {
+        "count": 1,
+        "time": "12:10"
+    },
+    {
+        "count": 0,
+        "time": "12:20"
+    },
+    {
+        "count": 0,
+        "time": "12:30"
+    }
 ]
 ```
-
 
