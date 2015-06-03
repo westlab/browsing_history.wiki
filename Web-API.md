@@ -177,3 +177,18 @@ X-Data-Count: 2
   "number_of_view":123
 }
 ```
+
+
+# GET /histograms/http
+
+```
+/histograms/http
+
+[
+{ "time": "10:00", "count": 100},
+{ "time": "10:10", "count": 200},
+{ "time": "10:20", "count": 300}
+]
+```
+
+
